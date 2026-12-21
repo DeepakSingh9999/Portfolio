@@ -26,7 +26,7 @@ export default function About(){
                         <IconMail stroke={2} color="#00ff00" size={40}/>
                     </button>
                     <button className="link-button icon-color-3" onClick={() => handleClick(3)}
-                        type="button" aria-label="Visti Deepak Singh's GitHub profile">
+                        type="button" aria-label="Visit Deepak Singh's GitHub profile">
                         <IconBrandGithub stroke={2} color="#ffff00" size={40}/>
                     </button>
                 </nav>
