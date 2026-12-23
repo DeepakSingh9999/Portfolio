@@ -8,6 +8,22 @@ export default function Experience(){
             <div className="experience-container center">
                     <article className="experience bottom-animation">
                         <header className="experience-heading">
+                            <h3 className="experience-title">Software Engineer Intern, HackerRank</h3>
+                            <p className="experience-duration">
+                                <time dateTime="2026-05">May 2026</time> - <time dateTime="2026-06">June 2026</time>
+                            </p>
+                        </header>
+                        <div className="experience-description">
+                            <ul>
+                                <li>Passed the HackerRank Software Engineer Intern certification exam, validating practical skills in data structures, algorithms, and debugginh within a strict time limit.</li>
+                                <li>Focused on readable, maintainable implementations that handle boundary inputs, time/space trade-offs, and automated test suites.</li>
+                                <li>Paired with the official HackerRank verification URL and issue date for quick credibility checks.</li>
+                            </ul>
+                        </div>
+                    </article>
+                
+                    <article className="experience bottom-animation">
+                        <header className="experience-heading">
                             <h3 className="experience-title">Frontend Developer Intern, Unified Mentors</h3>
                             <p className="experience-duration">
                                 <time dateTime="2025-03">March 2025</time> - <time dateTime="2025-09">September 2025</time>
@@ -23,24 +39,6 @@ export default function Experience(){
                             </ul>
                         </div>
                     </article>
-
-                
-                    <article className="experience bottom-animation">
-                        <header className="experience-heading">
-                            <h3 className="experience-title">Software Engineer Intern, HackerRank</h3>
-                            <p className="experience-duration">
-                                <time dateTime="2026-05">May 2026</time> - <time dateTime="2026-06">June 2026</time>
-                            </p>
-                        </header>
-                        <div className="experience-description">
-                            <ul>
-                                <li>Passed the HackerRank Software Engineer Intern certification exam, validating practical skills in data structures, algorithms, and debugginh within a strict time limit.</li>
-                                <li>Focused on readable, maintainable implementations that handle boundary inputs, time/space trade-offs, and automated test suites.</li>
-                                <li>Paired with the official HackerRank verification URL and issue date for quick credibility checks.</li>
-                            </ul>
-                        </div>
-                    </article>
-
                 
                     <article className="experience bottom-animation">
                         <header className="experience-heading">
