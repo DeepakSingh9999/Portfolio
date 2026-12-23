@@ -39,7 +39,7 @@ export default function Projects(){
         
         {id: 4,
             title: 'Sorting Visualizer',
-            image: `${projectLink1}`,
+            image: `${projectLink4}`,
             description: 'Built an interactive React sorting visualizer for Merge, Quick, Heap, & Bubble algorithms, verified for 100% accuracy against native JavaScript sorting using an async animation engine with auxiliary tracking arrays to sync recursive index shifts and color states without breaking DOM references.',
             techStack: 'HTML, CSS, JSX, REACT, REACT ROUTER',
             liveLink: 'https://github.com/DeepakSingh9999/',
@@ -48,7 +48,7 @@ export default function Projects(){
         
         {id: 5,
             title: 'Chef Gemini',
-            image: `${projectLink4}`,
+            image: `${projectLink5}`,
             description: 'This project sends a user provided set of ingredients to the Gemini API, which processes the input and responds with a creative recipe suggestion in Markdown, which then is displayed on frontend.',
             techStack: 'HTML, CSS, JSX, REACT, MARKDOWN',
             liveLink: 'https://chef-gemini-379n.vercel.app/',
@@ -57,7 +57,7 @@ export default function Projects(){
         
         {id: 6,
             title: 'Tenzie Game',
-            image: `${projectLink5}`,
+            image: `${projectLink6}`,
             description: 'A fun and simple dice game built with React. The goal is to roll until all dice show the same number. You can hold dice between rolls to lock their values and strategically reach victory! Interactive elements are enhanced with ARIA labels to improve accessibility for screen reader users.',
             techStack: 'HTML, CSS, JSX, REACT, ARIA',
             liveLink: 'https://tenzie-game-theta.vercel.app/',
@@ -66,7 +66,7 @@ export default function Projects(){
 
         {id: 7,
             title: 'Google Frontend Clone',
-            image: `${projectLink6}`,
+            image: `${projectLink7}`,
             description: 'This project is a frontend-only clone of Google’s search interfaces. It replicates the design and functionality of Google Search, Google Image Search, Google Advanced Search.',
             techStack: 'HTML, CSS, JAVASCRIPT',
             liveLink: 'https://search-clone-drab.vercel.app/',
