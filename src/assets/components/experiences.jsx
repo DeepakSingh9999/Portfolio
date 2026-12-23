@@ -23,6 +23,9 @@ export default function Experience(){
                             </ul>
                         </div>
                     </article>
+
+
+                //Demonstrated foundational problem-solving, data structures, and SQL querying skills in a timed coding assessment. Verified via a shareable HackerRank credential highlighting entry-level algorithmic and database readiness.
     
                     <article className="experience bottom-animation">
                         <header className="experience-heading">
