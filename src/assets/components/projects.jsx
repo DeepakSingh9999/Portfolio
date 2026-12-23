@@ -1,9 +1,10 @@
 import projectLink1 from '../images/project-van.png'
 import projectLink2 from '../images/project-horizon.webp'
 import projectLink3 from '../images/project-ticTacToe.png'
-import projectLink4 from '../images/project-chef.png'
-import projectLink5 from '../images/project-tenzie.png'
-import projectLink6 from '../images/project-clone.png'
+import projectLink4 from '../images/sort.webp'
+import projectLink5 from '../images/project-chef.png'
+import projectLink6 from '../images/project-tenzie.png'
+import projectLink7 from '../images/project-clone.png'
 
 
 export default function Projects(){
