@@ -37,6 +37,15 @@ export default function Projects(){
         },
         
         {id: 4,
+            title: 'Sorting Visualizer',
+            image: `${projectLink1}`,
+            description: 'Built an interactive React sorting visualizer for Merge, Quick, Heap, & Bubble algorithms, verified for 100% accuracy against native JavaScript sorting using an async animation engine with auxiliary tracking arrays to sync recursive index shifts and color states without breaking DOM references.',
+            techStack: 'HTML, CSS, JSX, REACT, REACT ROUTER',
+            liveLink: 'https://github.com/DeepakSingh9999/',
+            viewCode: 'https://github.com/DeepakSingh9999/'
+        },
+        
+        {id: 5,
             title: 'Chef Gemini',
             image: `${projectLink4}`,
             description: 'This project sends a user provided set of ingredients to the Gemini API, which processes the input and responds with a creative recipe suggestion in Markdown, which then is displayed on frontend.',
@@ -45,7 +54,7 @@ export default function Projects(){
             viewCode: 'https://github.com/DeepakSingh9999/Chef-Gemini'
         },
         
-        {id: 5,
+        {id: 6,
             title: 'Tenzie Game',
             image: `${projectLink5}`,
             description: 'A fun and simple dice game built with React. The goal is to roll until all dice show the same number. You can hold dice between rolls to lock their values and strategically reach victory! Interactive elements are enhanced with ARIA labels to improve accessibility for screen reader users.',
@@ -54,7 +63,7 @@ export default function Projects(){
             viewCode: 'https://github.com/DeepakSingh9999/Tenzie-Game'
         },
 
-        {id: 6,
+        {id: 7,
             title: 'Google Frontend Clone',
             image: `${projectLink6}`,
             description: 'This project is a frontend-only clone of Google’s search interfaces. It replicates the design and functionality of Google Search, Google Image Search, Google Advanced Search.',
